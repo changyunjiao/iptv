@@ -153,8 +153,6 @@ http://[2409:8a44:4219:c600:794f:69af:fb33:2f95]:8090/cdn/PLTV/88888888/224/3221
 http://[2409:8a44:4219:c600:794f:69af:fb33:2f95]:8090/cdn/PLTV/88888888/224/3221226471/index.m3u8
 #EXTINF:-1 tvg-id="CETV2" tvg-name="CETV2" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/CETV2.png" group-title="央视频道",CETV2
 http://[2409:8a44:4219:c600:794f:69af:fb33:2f95]:8090/cdn/PLTV/88888888/224/3221227194/index.m3u8
-#EXTINF:-1 tvg-id="CETV3" tvg-name="CETV3" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/CETV3.png" group-title="央视频道",CETV3
-http://[2409:8a44:4219:c600:794f:69af:fb33:2f95]:8090/cdn/PLTV/88888888/224/3221227352/index.m3u8
 #EXTINF:-1 tvg-id="CETV4" tvg-name="CETV4" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/CETV4.png" group-title="央视频道",CETV4
 http://[2409:8a44:4219:c600:794f:69af:fb33:2f95]:8090/cdn/PLTV/88888888/224/3221227200/index.m3u8
 #EXTINF:-1 tvg-id="CGTN" tvg-name="CGTN" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/CGTN.png" group-title="央视频道",CGTN
@@ -203,6 +201,8 @@ http://[2409:8a44:4219:c600:794f:69af:fb33:2f95]:8090/cdn/PLTV/88888888/224/3221
 http://107.150.60.122/live/dfwshd.m3u8
 #EXTINF:-1 tvg-id="东方卫视" tvg-name="东方卫视" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/东方卫视.png" http-user-agent="AptvPlayer-UA" group-title="地方卫视",东方卫视
 http://101.35.240.114:88/live.php?id=东方卫视
+#EXTINF:-1 tvg-id="东方卫视" tvg-name="东方卫视" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/东方卫视.png" http-user-agent="aliplayer" group-title="地方卫视",东方卫视
+http://101.35.240.114:88/live.php?id=东方卫视4K
 #EXTINF:-1 tvg-id="云南卫视" tvg-name="云南卫视" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/云南卫视.png" group-title="地方卫视",云南卫视
 http://[2409:8a44:4219:c600:794f:69af:fb33:2f95]:8090/cdn/PLTV/88888888/224/3221226660/index.m3u8
 #EXTINF:-1 tvg-id="云南卫视" tvg-name="云南卫视" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/云南卫视.png" group-title="地方卫视",云南卫视
@@ -313,6 +313,8 @@ http://[2409:8a44:4219:c600:794f:69af:fb33:2f95]:8090/cdn/PLTV/88888888/224/3221
 http://107.150.60.122/live/gdwshd.m3u8
 #EXTINF:-1 tvg-id="广东卫视" tvg-name="广东卫视" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/广东卫视.png" http-user-agent="AptvPlayer-UA" group-title="地方卫视",广东卫视
 http://101.35.240.114:88/live.php?id=广东卫视
+#EXTINF:-1 tvg-id="广东卫视" tvg-name="广东卫视" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/广东卫视.png" http-user-agent="aliplayer" group-title="地方卫视",广东卫视
+http://101.35.240.114:88/live.php?id=广东卫视4K
 #EXTINF:-1 tvg-id="广西卫视" tvg-name="广西卫视" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/广西卫视.png" group-title="地方卫视",广西卫视
 http://[2409:8a44:4219:c600:794f:69af:fb33:2f95]:8090/cdn/PLTV/88888888/224/3221226540/index.m3u8
 #EXTINF:-1 tvg-id="广西卫视" tvg-name="广西卫视" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/广西卫视.png" group-title="地方卫视",广西卫视
@@ -341,6 +343,8 @@ http://[2409:8a44:4219:c600:794f:69af:fb33:2f95]:8090/cdn/PLTV/88888888/224/3221
 http://107.150.60.122/live/jswshd.m3u8
 #EXTINF:-1 tvg-id="江苏卫视" tvg-name="江苏卫视" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/江苏卫视.png" http-user-agent="AptvPlayer-UA" http-header="Referer=https://litchi-play-encrypted-site.jstv.com/" group-title="地方卫视",江苏卫视
 http://101.35.240.114:88/live.php?id=江苏卫视
+#EXTINF:-1 tvg-id="江苏卫视" tvg-name="江苏卫视" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/江苏卫视.png" http-user-agent="aliplayer" group-title="地方卫视",江苏卫视
+http://101.35.240.114:88/live.php?id=江苏卫视4K
 #EXTINF:-1 tvg-id="江西卫视" tvg-name="江西卫视" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/江西卫视.png" group-title="地方卫视",江西卫视
 http://[2409:8a44:4219:c600:794f:69af:fb33:2f95]:8090/cdn/PLTV/88888888/224/3221226594/index.m3u8
 #EXTINF:-1 tvg-id="江西卫视" tvg-name="江西卫视" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/江西卫视.png" group-title="地方卫视",江西卫视
@@ -379,8 +383,6 @@ http://[2409:8a44:4219:c600:794f:69af:fb33:2f95]:8090/cdn/PLTV/88888888/224/3221
 http://[2409:8a44:4219:c600:794f:69af:fb33:2f95]:8090/cdn/PLTV/88888888/224/3221226700/index.m3u8
 #EXTINF:-1 tvg-id="深圳卫视" tvg-name="深圳卫视" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/深圳卫视.png" group-title="地方卫视",深圳卫视
 http://107.150.60.122/live/szwshd.m3u8
-#EXTINF:-1 tvg-id="深圳卫视" tvg-name="深圳卫视" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/深圳卫视.png" http-user-agent="AptvPlayer-UA" group-title="地方卫视",深圳卫视
-http://101.35.240.114:88/live.php?id=深圳卫视
 #EXTINF:-1 tvg-id="深圳卫视" tvg-name="深圳卫视" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/深圳卫视.png" http-user-agent="AptvPlayer-UA" group-title="地方卫视",深圳卫视
 http://101.35.240.114:88/live.php?id=深圳卫视4K
 #EXTINF:-1 tvg-id="湖北卫视" tvg-name="湖北卫视" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/湖北卫视.png" group-title="地方卫视",湖北卫视
@@ -470,9 +472,9 @@ http://[2409:8a44:4219:c600:794f:69af:fb33:2f95]:8090/cdn/PLTV/88888888/224/3221
 #EXTINF:-1 tvg-id="健康河南" tvg-name="健康河南" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/健康河南.png" group-title="河南频道",健康河南
 http://[2409:8a44:4219:c600:794f:69af:fb33:2f95]:8090/cdn/PLTV/88888888/224/3221227091/1.m3u8?fmt=ts2hls
 #EXTINF:-1 tvg-id="大美河南" tvg-name="大美河南" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/大美河南.png" group-title="河南频道",大美河南
-http://[2409:8a44:4219:c600:794f:69af:fb33:2f95]:8090/cdn/PLTV/88888888/224/3221226567/index.m3u8
-#EXTINF:-1 tvg-id="大美河南" tvg-name="大美河南" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/大美河南.png" group-title="河南频道",大美河南
 http://[2409:8a44:4219:c600:794f:69af:fb33:2f95]:8090/cdn/PLTV/88888888/224/3221227303/index.m3u8
+#EXTINF:-1 tvg-id="大美河南" tvg-name="大美河南" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/大美河南.png" group-title="河南频道",大美河南
+http://[2409:8a44:4219:c600:794f:69af:fb33:2f95]:8090/cdn/PLTV/88888888/224/3221226350/index.m3u8
 #EXTINF:-1 tvg-id="文物宝库" tvg-name="文物宝库" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/文物宝库.png" group-title="河南频道",文物宝库
 http://[2409:8a44:4219:c600:794f:69af:fb33:2f95]:8090/cdn/PLTV/88888888/224/3221226638/index.m3u8
 #EXTINF:-1 tvg-id="文物宝库" tvg-name="文物宝库" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/文物宝库.png" group-title="河南频道",文物宝库
