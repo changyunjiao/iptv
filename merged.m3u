@@ -7,28 +7,32 @@ http://[2409:8a44:4215:af00:e4a7:f05c:8b94:5e3d]:8090/cdn/PLTV/88888888/224/3221
 http://[2409:8a44:4215:af00:e4a7:f05c:8b94:5e3d]:8090/cdn/PLTV/88888888/224/3221226569/index.m3u8
 #EXTINF:-1 tvg-id="CCTV2" tvg-name="CCTV2" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/CCTV2.png" group-title="央视频道",CCTV2
 http://[2409:8a44:4215:af00:e4a7:f05c:8b94:5e3d]:8090/cdn/PLTV/88888888/224/3221226306/index.m3u8
-#EXTINF:-1 tvg-id="CCTV2" tvg-name="CCTV2" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/CCTV2.png" group-title="央视频道",CCTV2
-http://[2409:8a44:4215:af00:e4a7:f05c:8b94:5e3d]:8090/cdn/PLTV/88888888/224/3221227165/index.m3u8
 #EXTINF:-1 tvg-id="CCTV3" tvg-name="CCTV3" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/CCTV3.png" group-title="央视频道",CCTV3
 http://[2409:8a44:4215:af00:e4a7:f05c:8b94:5e3d]:8090/cdn/PLTV/88888888/224/3221226614/index.m3u8
 #EXTINF:-1 tvg-id="CCTV3" tvg-name="CCTV3" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/CCTV3.png" group-title="央视频道",CCTV3
 http://[2409:8a44:4215:af00:e4a7:f05c:8b94:5e3d]:8090/cdn/PLTV/88888888/224/3221226308/index.m3u8
+#EXTINF:-1 tvg-id="CCTV3" tvg-name="CCTV3" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/CCTV3.png" group-title="央视频道",CCTV3
+http://[2409:8a44:4215:af00:e4a7:f05c:8b94:5e3d]:8090/cdn/PLTV/88888888/224/3221227333/index.m3u8
+#EXTINF:-1 tvg-id="CCTV3" tvg-name="CCTV3" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/CCTV3.png" group-title="央视频道",CCTV3
+http://107.150.60.122/live/cctv3hd.m3u8
 #EXTINF:-1 tvg-id="CCTV4" tvg-name="CCTV4" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/CCTV4.png" group-title="央视频道",CCTV4
 http://[2409:8a44:4215:af00:e4a7:f05c:8b94:5e3d]:8090/cdn/PLTV/88888888/224/3221226656/index.m3u8
 #EXTINF:-1 tvg-id="CCTV4" tvg-name="CCTV4" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/CCTV4.png" group-title="央视频道",CCTV4
 http://[2409:8a44:4215:af00:e4a7:f05c:8b94:5e3d]:8090/cdn/PLTV/88888888/224/3221227235/index.m3u8
+#EXTINF:-1 tvg-id="CCTV4" tvg-name="CCTV4" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/CCTV4.png" group-title="央视频道",CCTV4
+http://107.150.60.122/live/cctv4hd.m3u8
 #EXTINF:-1 tvg-id="CCTV5" tvg-name="CCTV5" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/CCTV5.png" group-title="央视频道",CCTV5
 http://[2409:8a44:4215:af00:e4a7:f05c:8b94:5e3d]:8090/cdn/PLTV/88888888/224/3221226635/index.m3u8
 #EXTINF:-1 tvg-id="CCTV5" tvg-name="CCTV5" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/CCTV5.png" group-title="央视频道",CCTV5
 http://[2409:8a44:4215:af00:e4a7:f05c:8b94:5e3d]:8090/cdn/PLTV/88888888/224/3221226305/index.m3u8
+#EXTINF:-1 tvg-id="CCTV5" tvg-name="CCTV5" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/CCTV5.png" group-title="央视频道",CCTV5
+http://[2409:8a44:4215:af00:e4a7:f05c:8b94:5e3d]:8090/cdn/PLTV/88888888/224/3221227323/index.m3u8
 #EXTINF:-1 tvg-id="CCTV5" tvg-name="CCTV5" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/CCTV5.png" group-title="央视频道",CCTV5
 http://gmxw.7766.org:808/hls/93/index.m3u8
 #EXTINF:-1 tvg-id="CCTV5+" tvg-name="CCTV5+" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/CCTV5+.png" group-title="央视频道",CCTV5+
 http://[2409:8a44:4215:af00:e4a7:f05c:8b94:5e3d]:8090/cdn/PLTV/88888888/224/3221226716/index.m3u8
 #EXTINF:-1 tvg-id="CCTV5+" tvg-name="CCTV5+" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/CCTV5+.png" group-title="央视频道",CCTV5+
 http://[2409:8a44:4215:af00:e4a7:f05c:8b94:5e3d]:8090/cdn/PLTV/88888888/224/3221226609/index.m3u8
-#EXTINF:-1 tvg-id="CCTV5+" tvg-name="CCTV5+" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/CCTV5+.png" group-title="央视频道",CCTV5+
-http://[2409:8a44:4215:af00:e4a7:f05c:8b94:5e3d]:8090/cdn/PLTV/88888888/224/3221227348/index.m3u8
 #EXTINF:-1 tvg-id="CCTV5+" tvg-name="CCTV5+" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/CCTV5+.png" group-title="央视频道",CCTV5+
 http://120.76.248.139/live/bfgd/4200000246.m3u8
 #EXTINF:-1 tvg-id="CCTV6" tvg-name="CCTV6" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/CCTV6.png" group-title="央视频道",CCTV6
@@ -39,6 +43,8 @@ http://[2409:8a44:4215:af00:e4a7:f05c:8b94:5e3d]:8090/cdn/PLTV/88888888/224/3221
 http://[2409:8a44:4215:af00:e4a7:f05c:8b94:5e3d]:8090/cdn/PLTV/88888888/224/3221226678/index.m3u8
 #EXTINF:-1 tvg-id="CCTV7" tvg-name="CCTV7" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/CCTV7.png" group-title="央视频道",CCTV7
 http://[2409:8a44:4215:af00:e4a7:f05c:8b94:5e3d]:8090/cdn/PLTV/88888888/224/3221226486/index.m3u8
+#EXTINF:-1 tvg-id="CCTV7" tvg-name="CCTV7" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/CCTV7.png" group-title="央视频道",CCTV7
+http://[2409:8a44:4215:af00:e4a7:f05c:8b94:5e3d]:8090/cdn/PLTV/88888888/224/3221227180/index.m3u8
 #EXTINF:-1 tvg-id="CCTV8" tvg-name="CCTV8" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/CCTV8.png" group-title="央视频道",CCTV8
 http://[2409:8a44:4215:af00:e4a7:f05c:8b94:5e3d]:8090/cdn/PLTV/88888888/224/3221226687/index.m3u8
 #EXTINF:-1 tvg-id="CCTV8" tvg-name="CCTV8" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/CCTV8.png" group-title="央视频道",CCTV8
@@ -70,7 +76,7 @@ http://[2409:8a44:4215:af00:e4a7:f05c:8b94:5e3d]:8090/cdn/PLTV/88888888/224/3221
 #EXTINF:-1 tvg-id="CCTV14" tvg-name="CCTV14" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/CCTV14.png" group-title="央视频道",CCTV14
 http://[2409:8a44:4215:af00:e4a7:f05c:8b94:5e3d]:8090/cdn/PLTV/88888888/224/3221226475/index.m3u8
 #EXTINF:-1 tvg-id="CCTV14" tvg-name="CCTV14" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/CCTV14.png" group-title="央视频道",CCTV14
-http://[2409:8a44:4215:af00:e4a7:f05c:8b94:5e3d]:8090/cdn/PLTV/88888888/224/3221227173/index.m3u8
+http://107.150.60.122/live/cctv14hd.m3u8
 #EXTINF:-1 tvg-id="CCTV15" tvg-name="CCTV15" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/CCTV15.png" group-title="央视频道",CCTV15
 http://[2409:8a44:4215:af00:e4a7:f05c:8b94:5e3d]:8090/cdn/PLTV/88888888/224/3221226590/index.m3u8
 #EXTINF:-1 tvg-id="CCTV15" tvg-name="CCTV15" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/CCTV15.png" group-title="央视频道",CCTV15
@@ -88,6 +94,8 @@ http://[2409:8a44:4215:af00:e4a7:f05c:8b94:5e3d]:8090/cdn/PLTV/88888888/224/3221
 #EXTINF:-1 tvg-id="CETV1" tvg-name="CETV1" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/CETV1.png" group-title="央视频道",CETV1
 http://[2409:8a44:4215:af00:e4a7:f05c:8b94:5e3d]:8090/cdn/PLTV/88888888/224/3221226471/index.m3u8
 #EXTINF:-1 tvg-id="CETV1" tvg-name="CETV1" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/CETV1.png" group-title="央视频道",CETV1
+http://[2409:8a44:4215:af00:e4a7:f05c:8b94:5e3d]:8090/cdn/PLTV/88888888/224/3221227190/index.m3u8
+#EXTINF:-1 tvg-id="CETV1" tvg-name="CETV1" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/CETV1.png" group-title="央视频道",CETV1
 http://120.76.248.139/live/bfgd/4200000135.m3u8
 #EXTINF:-1 tvg-id="CETV2" tvg-name="CETV2" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/CETV2.png" group-title="央视频道",CETV2
 http://[2409:8a44:4215:af00:e4a7:f05c:8b94:5e3d]:8090/cdn/PLTV/88888888/224/3221227194/index.m3u8
@@ -95,12 +103,12 @@ http://[2409:8a44:4215:af00:e4a7:f05c:8b94:5e3d]:8090/cdn/PLTV/88888888/224/3221
 http://[2409:8a44:4215:af00:e4a7:f05c:8b94:5e3d]:8090/cdn/PLTV/88888888/224/3221227352/index.m3u8
 #EXTINF:-1 tvg-id="CETV4" tvg-name="CETV4" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/CETV4.png" group-title="央视频道",CETV4
 http://[2409:8a44:4215:af00:e4a7:f05c:8b94:5e3d]:8090/cdn/PLTV/88888888/224/3221227200/index.m3u8
-#EXTINF:-1 tvg-id="CETV4" tvg-name="CETV4" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/CETV4.png" group-title="央视频道",CETV4
-http://[2409:8a44:4215:af00:e4a7:f05c:8b94:5e3d]:8090/cdn/PLTV/88888888/224/3221227331/index.m3u8
 #EXTINF:-1 tvg-id="CGTN" tvg-name="CGTN" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/CGTN.png" group-title="央视频道",CGTN
 http://[2409:8a44:4215:af00:e4a7:f05c:8b94:5e3d]:8090/cdn/PLTV/88888888/224/3221226587/index.m3u8
 #EXTINF:-1 tvg-id="CGTN" tvg-name="CGTN" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/CGTN.png" group-title="央视频道",CGTN
 http://[2409:8a44:4215:af00:e4a7:f05c:8b94:5e3d]:8090/cdn/PLTV/88888888/224/3221226476/index.m3u8
+#EXTINF:-1 tvg-id="CGTN" tvg-name="CGTN" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/CGTN.png" group-title="央视频道",CGTN
+http://[2409:8a44:4215:af00:e4a7:f05c:8b94:5e3d]:8090/cdn/PLTV/88888888/224/3221227350/index.m3u8
 #EXTINF:-1 tvg-id="CGTN" tvg-name="CGTN" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/CGTN.png" group-title="央视频道",CGTN
 https://english-livebkali.cgtn.com/live/encgtn_0.m3u8
 #EXTINF:-1 tvg-id="CGTN" tvg-name="CGTN" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/CGTN.png" group-title="央视频道",CGTN
@@ -152,6 +160,8 @@ http://[2409:8a44:4215:af00:e4a7:f05c:8b94:5e3d]:8090/cdn/PLTV/88888888/224/3221
 #EXTINF:-1 tvg-id="云南卫视" tvg-name="云南卫视" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/云南卫视.png" group-title="地方卫视",云南卫视
 http://[2409:8a44:4215:af00:e4a7:f05c:8b94:5e3d]:8090/cdn/PLTV/88888888/224/3221226427/index.m3u8
 #EXTINF:-1 tvg-id="云南卫视" tvg-name="云南卫视" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/云南卫视.png" group-title="地方卫视",云南卫视
+http://[2409:8a44:4215:af00:e4a7:f05c:8b94:5e3d]:8090/cdn/PLTV/88888888/224/3221227211/index.m3u8
+#EXTINF:-1 tvg-id="云南卫视" tvg-name="云南卫视" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/云南卫视.png" group-title="地方卫视",云南卫视
 http://120.76.248.139/live/bfgd/4200000482.m3u8
 #EXTINF:-1 tvg-id="人间卫视" tvg-name="人间卫视" tvg-logo="https://live.zbds.top/logo/人间卫视.png" group-title="地方卫视",人间卫视
 https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/chunklist_w511254805.m3u8
@@ -170,8 +180,6 @@ http://[2409:8a44:4215:af00:e4a7:f05c:8b94:5e3d]:8090/cdn/PLTV/88888888/224/3221
 #EXTINF:-1 tvg-id="北京卫视" tvg-name="北京卫视" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/北京卫视.png" group-title="地方卫视",北京卫视
 http://[2409:8a44:4215:af00:e4a7:f05c:8b94:5e3d]:8090/cdn/PLTV/88888888/224/3221226452/index.m3u8
 #EXTINF:-1 tvg-id="北京卫视" tvg-name="北京卫视" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/北京卫视.png" group-title="地方卫视",北京卫视
-http://[2409:8a44:4215:af00:e4a7:f05c:8b94:5e3d]:8090/cdn/PLTV/88888888/224/3221227179/index.m3u8
-#EXTINF:-1 tvg-id="北京卫视" tvg-name="北京卫视" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/北京卫视.png" group-title="地方卫视",北京卫视
 http://120.76.248.139/live/bfgd/4200000083.m3u8
 #EXTINF:-1 tvg-id="北京卫视4K" tvg-name="北京卫视4K" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/北京卫视4K.png" group-title="地方卫视",北京卫视4K
 http://[2409:8a44:4215:af00:e4a7:f05c:8b94:5e3d]:8090/cdn/PLTV/88888888/224/3221226677/index.m3u8
@@ -187,12 +195,16 @@ http://[2409:8a44:4215:af00:e4a7:f05c:8b94:5e3d]:8090/cdn/PLTV/88888888/224/3221
 http://[2409:8a44:4215:af00:e4a7:f05c:8b94:5e3d]:8090/cdn/PLTV/88888888/224/3221226573/index.m3u8
 #EXTINF:-1 tvg-id="四川卫视" tvg-name="四川卫视" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/四川卫视.png" group-title="地方卫视",四川卫视
 http://[2409:8a44:4215:af00:e4a7:f05c:8b94:5e3d]:8090/cdn/PLTV/88888888/224/3221226429/index.m3u8
+#EXTINF:-1 tvg-id="四川卫视" tvg-name="四川卫视" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/四川卫视.png" group-title="地方卫视",四川卫视
+http://[2409:8a44:4215:af00:e4a7:f05c:8b94:5e3d]:8090/cdn/PLTV/88888888/224/3221227197/index.m3u8
 #EXTINF:-1 tvg-id="大湾区卫视" tvg-name="大湾区卫视" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/大湾区卫视.png" group-title="地方卫视",大湾区卫视
 http://[2409:8a44:4215:af00:e4a7:f05c:8b94:5e3d]:8090/cdn/PLTV/88888888/224/3221227278/index.m3u8
 #EXTINF:-1 tvg-id="天津卫视" tvg-name="天津卫视" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/天津卫视.png" group-title="地方卫视",天津卫视
 http://[2409:8a44:4215:af00:e4a7:f05c:8b94:5e3d]:8090/cdn/PLTV/88888888/224/3221226621/index.m3u8
 #EXTINF:-1 tvg-id="天津卫视" tvg-name="天津卫视" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/天津卫视.png" group-title="地方卫视",天津卫视
 http://[2409:8a44:4215:af00:e4a7:f05c:8b94:5e3d]:8090/cdn/PLTV/88888888/224/3221226422/index.m3u8
+#EXTINF:-1 tvg-id="天津卫视" tvg-name="天津卫视" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/天津卫视.png" group-title="地方卫视",天津卫视
+http://[2409:8a44:4215:af00:e4a7:f05c:8b94:5e3d]:8090/cdn/PLTV/88888888/224/3221227209/index.m3u8
 #EXTINF:-1 tvg-id="宁夏卫视" tvg-name="宁夏卫视" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/宁夏卫视.png" group-title="地方卫视",宁夏卫视
 http://[2409:8a44:4215:af00:e4a7:f05c:8b94:5e3d]:8090/cdn/PLTV/88888888/224/3221226710/index.m3u8
 #EXTINF:-1 tvg-id="宁夏卫视" tvg-name="宁夏卫视" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/宁夏卫视.png" group-title="地方卫视",宁夏卫视
@@ -215,6 +227,8 @@ http://120.76.248.139/live/bfgd/4200000099.m3u8
 http://[2409:8a44:4215:af00:e4a7:f05c:8b94:5e3d]:8090/cdn/PLTV/88888888/224/3221226552/index.m3u8
 #EXTINF:-1 tvg-id="山西卫视" tvg-name="山西卫视" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/山西卫视.png" group-title="地方卫视",山西卫视
 http://[2409:8a44:4215:af00:e4a7:f05c:8b94:5e3d]:8090/cdn/PLTV/88888888/224/3221226419/index.m3u8
+#EXTINF:-1 tvg-id="山西卫视" tvg-name="山西卫视" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/山西卫视.png" group-title="地方卫视",山西卫视
+http://[2409:8a44:4215:af00:e4a7:f05c:8b94:5e3d]:8090/cdn/PLTV/88888888/224/3221227191/index.m3u8
 #EXTINF:-1 tvg-id="广东卫视" tvg-name="广东卫视" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/广东卫视.png" group-title="地方卫视",广东卫视
 http://[2409:8a44:4215:af00:e4a7:f05c:8b94:5e3d]:8090/cdn/PLTV/88888888/224/3221226525/index.m3u8
 #EXTINF:-1 tvg-id="广东卫视" tvg-name="广东卫视" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/广东卫视.png" group-title="地方卫视",广东卫视
@@ -238,8 +252,6 @@ http://l.cztvcloud.com/channels/lantian/SXxinchang2/720p.m3u8#
 #EXTINF:-1 tvg-id="新疆卫视" tvg-name="新疆卫视" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/新疆卫视.png" group-title="地方卫视",新疆卫视
 http://[2409:8a44:4215:af00:e4a7:f05c:8b94:5e3d]:8090/cdn/PLTV/88888888/224/3221226409/index.m3u8
 #EXTINF:-1 tvg-id="新疆卫视" tvg-name="新疆卫视" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/新疆卫视.png" group-title="地方卫视",新疆卫视
-http://[2409:8a44:4215:af00:e4a7:f05c:8b94:5e3d]:8090/cdn/PLTV/88888888/224/3221227193/index.m3u8
-#EXTINF:-1 tvg-id="新疆卫视" tvg-name="新疆卫视" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/新疆卫视.png" group-title="地方卫视",新疆卫视
 http://218.84.12.186:8001/hls/main/playlist.m3u8?zxinjd;http://218.84.12.186:8001/hls/main/playlist.m3u8zxinjd
 #EXTINF:-1 tvg-id="江苏卫视" tvg-name="江苏卫视" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/江苏卫视.png" group-title="地方卫视",江苏卫视
 http://[2409:8a44:4215:af00:e4a7:f05c:8b94:5e3d]:8090/cdn/PLTV/88888888/224/3221226722/index.m3u8
@@ -255,8 +267,6 @@ http://[2409:8a44:4215:af00:e4a7:f05c:8b94:5e3d]:8090/cdn/PLTV/88888888/224/3221
 http://[2409:8a44:4215:af00:e4a7:f05c:8b94:5e3d]:8090/cdn/PLTV/88888888/224/3221226611/index.m3u8
 #EXTINF:-1 tvg-id="河北卫视" tvg-name="河北卫视" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/河北卫视.png" group-title="地方卫视",河北卫视
 http://[2409:8a44:4215:af00:e4a7:f05c:8b94:5e3d]:8090/cdn/PLTV/88888888/224/3221226462/index.m3u8
-#EXTINF:-1 tvg-id="河北卫视" tvg-name="河北卫视" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/河北卫视.png" group-title="地方卫视",河北卫视
-http://[2409:8a44:4215:af00:e4a7:f05c:8b94:5e3d]:8090/cdn/PLTV/88888888/224/3221227222/index.m3u8
 #EXTINF:-1 tvg-id="河北卫视" tvg-name="河北卫视" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/河北卫视.png" group-title="地方卫视",河北卫视
 http://120.76.248.139/live/bfgd/4200000108.m3u8
 #EXTINF:-1 tvg-id="河北4K" tvg-name="河北4K" group-title="地方卫视",河北4K
@@ -292,6 +302,8 @@ http://[2409:8a44:4215:af00:e4a7:f05c:8b94:5e3d]:8090/cdn/PLTV/88888888/224/3221
 #EXTINF:-1 tvg-id="湖南卫视" tvg-name="湖南卫视" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/湖南卫视.png" group-title="地方卫视",湖南卫视
 http://[2409:8a44:4215:af00:e4a7:f05c:8b94:5e3d]:8090/cdn/PLTV/88888888/224/3221226657/index.m3u8
 #EXTINF:-1 tvg-id="湖南卫视" tvg-name="湖南卫视" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/湖南卫视.png" group-title="地方卫视",湖南卫视
+http://[2409:8a44:4215:af00:e4a7:f05c:8b94:5e3d]:8090/cdn/PLTV/88888888/224/3221227205/index.m3u8
+#EXTINF:-1 tvg-id="湖南卫视" tvg-name="湖南卫视" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/湖南卫视.png" group-title="地方卫视",湖南卫视
 http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
 #EXTINF:-1 tvg-id="甘肃卫视" tvg-name="甘肃卫视" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/甘肃卫视.png" group-title="地方卫视",甘肃卫视
 http://[2409:8a44:4215:af00:e4a7:f05c:8b94:5e3d]:8090/cdn/PLTV/88888888/224/3221226547/index.m3u8
@@ -299,18 +311,20 @@ http://[2409:8a44:4215:af00:e4a7:f05c:8b94:5e3d]:8090/cdn/PLTV/88888888/224/3221
 http://[2409:8a44:4215:af00:e4a7:f05c:8b94:5e3d]:8090/cdn/PLTV/88888888/224/3221226415/index.m3u8
 #EXTINF:-1 tvg-id="甘肃卫视" tvg-name="甘肃卫视" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/甘肃卫视.png" group-title="地方卫视",甘肃卫视
 http://218.13.170.98:9901/tsfile/live/0141_1.m3u8
+#EXTINF:-1 tvg-id="甘肃卫视" tvg-name="甘肃卫视" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/甘肃卫视.png" group-title="地方卫视",甘肃卫视
+http://107.150.60.122/live/gswshd.m3u8
 #EXTINF:-1 tvg-id="西藏卫视" tvg-name="西藏卫视" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/西藏卫视.png" group-title="地方卫视",西藏卫视
 http://[2409:8a44:4215:af00:e4a7:f05c:8b94:5e3d]:8090/cdn/PLTV/88888888/224/3221226669/index.m3u8
 #EXTINF:-1 tvg-id="西藏卫视" tvg-name="西藏卫视" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/西藏卫视.png" group-title="地方卫视",西藏卫视
 http://[2409:8a44:4215:af00:e4a7:f05c:8b94:5e3d]:8090/cdn/PLTV/88888888/224/3221226408/index.m3u8
-#EXTINF:-1 tvg-id="西藏卫视" tvg-name="西藏卫视" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/西藏卫视.png" group-title="地方卫视",西藏卫视
-http://[2409:8a44:4215:af00:e4a7:f05c:8b94:5e3d]:8090/cdn/PLTV/88888888/224/3221227218/index.m3u8
 #EXTINF:-1 tvg-id="西藏卫视" tvg-name="西藏卫视" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/西藏卫视.png" group-title="地方卫视",西藏卫视
 http://120.76.248.139/live/bfgd/4200000121.m3u8
 #EXTINF:-1 tvg-id="贵州卫视" tvg-name="贵州卫视" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/贵州卫视.png" group-title="地方卫视",贵州卫视
 http://[2409:8a44:4215:af00:e4a7:f05c:8b94:5e3d]:8090/cdn/PLTV/88888888/224/3221226632/index.m3u8
 #EXTINF:-1 tvg-id="贵州卫视" tvg-name="贵州卫视" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/贵州卫视.png" group-title="地方卫视",贵州卫视
 http://[2409:8a44:4215:af00:e4a7:f05c:8b94:5e3d]:8090/cdn/PLTV/88888888/224/3221226460/index.m3u8
+#EXTINF:-1 tvg-id="贵州卫视" tvg-name="贵州卫视" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/贵州卫视.png" group-title="地方卫视",贵州卫视
+http://107.150.60.122/live/gzwshd.m3u8
 #EXTINF:-1 tvg-id="辽宁卫视" tvg-name="辽宁卫视" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/辽宁卫视.png" group-title="地方卫视",辽宁卫视
 http://[2409:8a44:4215:af00:e4a7:f05c:8b94:5e3d]:8090/cdn/PLTV/88888888/224/3221226586/index.m3u8
 #EXTINF:-1 tvg-id="辽宁卫视" tvg-name="辽宁卫视" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/辽宁卫视.png" group-title="地方卫视",辽宁卫视
@@ -330,15 +344,19 @@ http://[2409:8a44:4215:af00:e4a7:f05c:8b94:5e3d]:8090/cdn/PLTV/88888888/224/3221
 #EXTINF:-1 tvg-id="青海卫视" tvg-name="青海卫视" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/青海卫视.png" group-title="地方卫视",青海卫视
 http://[2409:8a44:4215:af00:e4a7:f05c:8b94:5e3d]:8090/cdn/PLTV/88888888/224/3221226414/index.m3u8
 #EXTINF:-1 tvg-id="青海卫视" tvg-name="青海卫视" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/青海卫视.png" group-title="地方卫视",青海卫视
-http://[2409:8a44:4215:af00:e4a7:f05c:8b94:5e3d]:8090/cdn/PLTV/88888888/224/3221227189/index.m3u8
-#EXTINF:-1 tvg-id="青海卫视" tvg-name="青海卫视" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/青海卫视.png" group-title="地方卫视",青海卫视
 http://120.76.248.139/live/bfgd/4200000111.m3u8
+#EXTINF:-1 tvg-id="青海卫视" tvg-name="青海卫视" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/青海卫视.png" group-title="地方卫视",青海卫视
+http://107.150.60.122/live/qhws.m3u8
 #EXTINF:-1 tvg-id="黑龙江卫视" tvg-name="黑龙江卫视" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/黑龙江卫视.png" group-title="地方卫视",黑龙江卫视
 http://[2409:8a44:4215:af00:e4a7:f05c:8b94:5e3d]:8090/cdn/PLTV/88888888/224/3221226533/index.m3u8
 #EXTINF:-1 tvg-id="黑龙江卫视" tvg-name="黑龙江卫视" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/黑龙江卫视.png" group-title="地方卫视",黑龙江卫视
 http://[2409:8a44:4215:af00:e4a7:f05c:8b94:5e3d]:8090/cdn/PLTV/88888888/224/3221226453/index.m3u8
 #EXTINF:-1 tvg-id="黑龙江卫视" tvg-name="黑龙江卫视" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/黑龙江卫视.png" group-title="地方卫视",黑龙江卫视
+http://[2409:8a44:4215:af00:e4a7:f05c:8b94:5e3d]:8090/cdn/PLTV/88888888/224/3221227207/index.m3u8
+#EXTINF:-1 tvg-id="黑龙江卫视" tvg-name="黑龙江卫视" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/黑龙江卫视.png" group-title="地方卫视",黑龙江卫视
 https://idclive.hljtv.com:4430/live/hljws_own.m3u8
+#EXTINF:-1 tvg-name="山东教育" group-title="地方卫视",山东教育
+http://107.150.60.122/live/sdjy.m3u8
 #EXTINF:-1 tvg-id="浙江少儿" tvg-name="浙江少儿" tvg-logo="https://www.xn--rgv465a.top/tvlogo/浙江少儿.png" group-title="地方卫视",浙江少儿
 https://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8?
 #EXTINF:-1 tvg-id="河南卫视" tvg-name="河南卫视" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/河南卫视.png" group-title="河南频道",河南卫视
@@ -398,9 +416,9 @@ http://[2409:8a44:4215:af00:e4a7:f05c:8b94:5e3d]:8090/cdn/PLTV/88888888/224/3221
 #EXTINF:-1 tvg-id="文物宝库" tvg-name="文物宝库" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/文物宝库.png" group-title="河南频道",文物宝库
 http://[2409:8a44:4215:af00:e4a7:f05c:8b94:5e3d]:8090/cdn/PLTV/88888888/224/3221226447/index.m3u8
 #EXTINF:-1 tvg-id="大美河南" tvg-name="大美河南" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/大美河南.png" group-title="河南频道",大美河南
-http://[2409:8a44:4215:af00:e4a7:f05c:8b94:5e3d]:8090/cdn/PLTV/88888888/224/3221226567/index.m3u8
-#EXTINF:-1 tvg-id="大美河南" tvg-name="大美河南" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/大美河南.png" group-title="河南频道",大美河南
 http://[2409:8a44:4215:af00:e4a7:f05c:8b94:5e3d]:8090/cdn/PLTV/88888888/224/3221227303/index.m3u8
+#EXTINF:-1 tvg-id="大美河南" tvg-name="大美河南" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/大美河南.png" group-title="河南频道",大美河南
+http://[2409:8a44:4215:af00:e4a7:f05c:8b94:5e3d]:8090/cdn/PLTV/88888888/224/3221226350/index.m3u8
 #EXTINF:-1 tvg-id="健康河南" tvg-name="健康河南" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/健康河南.png" group-title="河南频道",健康河南
 http://[2409:8a44:4215:af00:e4a7:f05c:8b94:5e3d]:8090/cdn/PLTV/88888888/224/3221227110/index.m3u8
 #EXTINF:-1 tvg-id="健康河南" tvg-name="健康河南" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/健康河南.png" group-title="河南频道",健康河南
@@ -514,9 +532,9 @@ http://[2409:8a44:4215:af00:e4a7:f05c:8b94:5e3d]:8090/cdn/PLTV/88888888/224/3221
 #EXTINF:-1 tvg-id="开封文化旅游" tvg-name="开封文化旅游" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/开封文化旅游.png" group-title="地方频道",开封文化旅游
 http://[2409:8a44:4215:af00:e4a7:f05c:8b94:5e3d]:8090/cdn/PLTV/88888888/224/3221226396/index.m3u8
 #EXTINF:-1 tvg-id="开封新闻综合" tvg-name="开封新闻综合" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/开封新闻综合.png" group-title="地方频道",开封新闻综合
-http://[2409:8a44:4215:af00:e4a7:f05c:8b94:5e3d]:8090/cdn/PLTV/88888888/224/3221226689/index.m3u8
-#EXTINF:-1 tvg-id="开封新闻综合" tvg-name="开封新闻综合" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/开封新闻综合.png" group-title="地方频道",开封新闻综合
 http://[2409:8a44:4215:af00:e4a7:f05c:8b94:5e3d]:8090/cdn/PLTV/88888888/224/3221226398/index.m3u8
+#EXTINF:-1 tvg-id="开封新闻综合" tvg-name="开封新闻综合" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/开封新闻综合.png" group-title="地方频道",开封新闻综合
+http://[2409:8a44:4215:af00:e4a7:f05c:8b94:5e3d]:8090/cdn/PLTV/88888888/224/3221226689/index.m3u8
 #EXTINF:-1 tvg-id="新乡公共" tvg-name="新乡公共" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/新乡公共.png" group-title="地方频道",新乡公共
 http://[2409:8a44:4215:af00:e4a7:f05c:8b94:5e3d]:8090/cdn/PLTV/88888888/224/3221226667/index.m3u8
 #EXTINF:-1 tvg-id="新乡公共" tvg-name="新乡公共" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/新乡公共.png" group-title="地方频道",新乡公共
@@ -585,8 +603,6 @@ http://[2409:8a44:4215:af00:e4a7:f05c:8b94:5e3d]:8090/cdn/PLTV/88888888/224/3221
 http://[2409:8a44:4215:af00:e4a7:f05c:8b94:5e3d]:8090/cdn/PLTV/88888888/224/3221226616/index.m3u8
 #EXTINF:-1 tvg-id="焦作公共" tvg-name="焦作公共" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/焦作公共.png" group-title="地方频道",焦作公共
 http://[2409:8a44:4215:af00:e4a7:f05c:8b94:5e3d]:8090/cdn/PLTV/88888888/224/3221226391/index.m3u8
-#EXTINF:-1 tvg-id="焦作教育" tvg-name="焦作教育" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/焦作教育.png" group-title="地方频道",焦作教育
-http://[2409:8a44:4215:af00:e4a7:f05c:8b94:5e3d]:8090/cdn/PLTV/88888888/224/3221226648/index.m3u8
 #EXTINF:-1 tvg-id="焦作综合" tvg-name="焦作综合" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/焦作综合.png" group-title="地方频道",焦作综合
 http://[2409:8a44:4215:af00:e4a7:f05c:8b94:5e3d]:8090/cdn/PLTV/88888888/224/3221226604/index.m3u8
 #EXTINF:-1 tvg-id="焦作综合" tvg-name="焦作综合" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/焦作综合.png" group-title="地方频道",焦作综合
@@ -1033,12 +1049,6 @@ http://[2409:8a44:4215:af00:e4a7:f05c:8b94:5e3d]:8090/cdn/PLTV/88888888/224/3221
 http://[2409:8a44:4215:af00:e4a7:f05c:8b94:5e3d]:8090/cdn/PLTV/88888888/224/3221226583/index.m3u8
 #EXTINF:-1 tvg-id="东方财经" tvg-name="东方财经" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/东方财经.png" group-title="数字频道",东方财经
 http://[2409:8a44:4215:af00:e4a7:f05c:8b94:5e3d]:8090/cdn/PLTV/88888888/224/3221226327/index.m3u8
-#EXTINF:-1 tvg-id="中华特产" tvg-name="中华特产" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/中华特产.png" group-title="数字频道",中华特产
-http://[2409:8a44:4215:af00:e4a7:f05c:8b94:5e3d]:8090/cdn/PLTV/88888888/224/3221226585/index.m3u8
-#EXTINF:-1 tvg-id="中华特产" tvg-name="中华特产" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/中华特产.png" group-title="数字频道",中华特产
-http://[2409:8a44:4215:af00:e4a7:f05c:8b94:5e3d]:8090/cdn/PLTV/88888888/224/3221226897/1.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-id="中华特产" tvg-name="中华特产" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/中华特产.png" group-title="数字频道",中华特产
-http://120.76.248.139/live/bfgd/4200000158.m3u8
 #EXTINF:-1 tvg-id="中国天气" tvg-name="中国天气" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/中国天气.png" group-title="数字频道",中国天气
 http://[2409:8a44:4215:af00:e4a7:f05c:8b94:5e3d]:8090/cdn/PLTV/88888888/224/3221226329/index.m3u8
 #EXTINF:-1 tvg-id="中国天气" tvg-name="中国天气" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/中国天气.png" group-title="数字频道",中国天气
@@ -1117,8 +1127,6 @@ http://[2409:8a44:4215:af00:e4a7:f05c:8b94:5e3d]:8090/cdn/PLTV/88888888/224/3221
 http://[2409:8a44:4215:af00:e4a7:f05c:8b94:5e3d]:8090/cdn/PLTV/88888888/224/3221226323/index.m3u8
 #EXTINF:-1 tvg-id="欢笑剧场" tvg-name="欢笑剧场" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/欢笑剧场.png" group-title="数字频道",欢笑剧场
 http://[2409:8a44:4215:af00:e4a7:f05c:8b94:5e3d]:8090/cdn/PLTV/88888888/224/3221226882/1.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-id="求索记录4K" tvg-name="求索记录4K" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/求索记录4K.png" group-title="数字频道",求索记录4K
-http://[2409:8a44:4215:af00:e4a7:f05c:8b94:5e3d]:8090/cdn/PLTV/88888888/224/3221227381/index.m3u8
 #EXTINF:-1 tvg-id="汽摩" tvg-name="汽摩" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/汽摩.png" group-title="数字频道",汽摩
 http://[2409:8a44:4215:af00:e4a7:f05c:8b94:5e3d]:8090/cdn/PLTV/88888888/224/3221227123/1.m3u8?fmt=ts2hls
 #EXTINF:-1 tvg-id="法治天地" tvg-name="法治天地" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/法治天地.png" group-title="数字频道",法治天地
@@ -1169,6 +1177,8 @@ http://[2409:8a44:4215:af00:e4a7:f05c:8b94:5e3d]:8090/cdn/PLTV/88888888/224/3221
 http://[2409:8a44:4215:af00:e4a7:f05c:8b94:5e3d]:8090/cdn/PLTV/88888888/224/3221226668/index.m3u8
 #EXTINF:-1 tvg-name="高尔夫·网球" group-title="数字频道",高尔夫·网球
 http://107.150.60.122/live/gefwq.m3u8
+#EXTINF:-1 tvg-id="求索记录4K" tvg-name="求索记录4K" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/求索记录4K.png" group-title="数字频道",求索记录4K
+http://[2409:8a44:4215:af00:e4a7:f05c:8b94:5e3d]:8090/cdn/PLTV/88888888/224/3221227381/index.m3u8
 #EXTINF:-1 tvg-id="东阳影视生活" tvg-name="东阳影视生活" tvg-logo="https://www.xn--rgv465a.top/tvlogo/东阳影视生活.png" group-title="电影频道",东阳影视生活
 http://l.cztvcloud.com/channels/lantian/SXdongyang1/720p.m3u8
 #EXTINF:-1 tvg-id="南宁影视娱乐" tvg-name="南宁影视娱乐" tvg-logo="https://www.xn--rgv465a.top/tvlogo/南宁影视娱乐.png" group-title="电影频道",南宁影视娱乐
@@ -1179,6 +1189,10 @@ https://ali-m-l.cztv.com/channels/lantian/channel004/1080p.m3u8
 http://120.76.248.139/live/bfgd/4200000070.m3u8
 #EXTINF:-1 tvg-name="SITV东方财经" group-title="其它",SITV东方财经
 http://[2409:8a44:4215:af00:e4a7:f05c:8b94:5e3d]:8090/cdn/PLTV/88888888/224/3221226843/1.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="中华特产" tvg-name="中华特产" tvg-logo="https://tb.zbds.top/logo/中华特产.png" group-title="其它",中华特产
+http://[2409:8a44:4215:af00:e4a7:f05c:8b94:5e3d]:8090/cdn/PLTV/88888888/224/3221226897/1.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="中华特产" tvg-name="中华特产" tvg-logo="https://tb.zbds.top/logo/中华特产.png" group-title="其它",中华特产
+http://120.76.248.139/live/bfgd/4200000158.m3u8
 #EXTINF:-1 tvg-name="咪咕视频" group-title="其它",咪咕视频
 http://[2409:8a44:4215:af00:e4a7:f05c:8b94:5e3d]:8090/cdn/PLTV/88888888/224/3221227258/1.m3u8?fmt=ts2hls
 #EXTINF:-1 tvg-name="国学" group-title="其它",国学
